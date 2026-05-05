@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio-5",
+  "version": "1.0.0",
+  "description": "5.  **Acceso y Manipulación de Datos (Modelos/Capa de Datos):**\r     *   **General:** Interacción con la(s) fuente(s) de datos (bases de datos, archivos, APIs externas). Esto incluye crear, leer, actualizar y eliminar datos (CRUD).\r     *   **General:** A menudo implica la definición de \"modelos\" que representan la estructura de los datos.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

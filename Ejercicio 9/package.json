@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio-9",
+  "version": "1.0.0",
+  "description": "9.  **Configuración:**\r     *   **General:** Gestionar variables y parámetros que pueden cambiar entre diferentes entornos (desarrollo, pruebas, producción), como credenciales de bases de datos, claves de API, puertos, etc.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

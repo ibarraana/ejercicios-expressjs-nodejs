@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio-4",
+  "version": "1.0.0",
+  "description": "4.  **Lógica de Negocio (Controladores/Servicios):**\r     *   **General:** El \"corazón\" de la aplicación. Contiene las reglas, cálculos y procesos que definen cómo la aplicación responde a las peticiones y manipula los datos para cumplir los objetivos del sistema.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

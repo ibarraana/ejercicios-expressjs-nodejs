@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio-2",
+  "version": "1.0.0",
+  "description": "2.  **Enrutamiento (Routing):**\r     *   **General:** Determinar qué código o lógica debe ejecutarse en función de la URL y el método HTTP de la petición. Es como el \"despachador\" de tráfico.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

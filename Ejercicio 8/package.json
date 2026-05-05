@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio-8",
+  "version": "1.0.0",
+  "description": "8.  **Validación de Datos:**\r     *   **General:** Asegurar que los datos recibidos del cliente (o de otras fuentes) sean correctos, completos y tengan el formato esperado antes de procesarlos o almacenarlos.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

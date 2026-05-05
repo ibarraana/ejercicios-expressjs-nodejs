@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio-7",
+  "version": "1.0.0",
+  "description": "7.  **Manejo de Errores:**\r     *   **General:** Capturar errores que ocurren durante el procesamiento de una petición y responder adecuadamente al cliente (ej., con un código de error y un mensaje útil) y/o registrarlos para depuración.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio-11",
+  "version": "1.0.0",
+  "description": "11. **Logging y Monitoreo:**\r     *   **General:** Registrar eventos importantes, errores, y métricas de rendimiento para depuración, auditoría y análisis del comportamiento del sistema.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio-6",
+  "version": "1.0.0",
+  "description": "6.  **Autenticación y Autorización:**\r     *   **General:**\r         *   **Autenticación:** Verificar la identidad de un usuario (¿quién eres?).\r         *   **Autorización:** Determinar qué acciones puede realizar un usuario autenticado (¿qué tienes permitido hacer?).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
